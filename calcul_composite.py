@@ -3,18 +3,6 @@
 """
 CALCUL COMPOSITE
 ================
-Reprise en Python de la feuille Excel « Feuille_calcul_Composite.xlsx » :
-
-  1. Pli UD      : micromécanique (loi des mélanges, Halpin-Tsaï, auto-cohérent,
-                   Puck) + tissu sergé et mat, taux de fibres, épaisseur, résistances.
-  2. Stratifié   : théorie classique des stratifiés (matrice [A]), modules
-                   équivalents Ex, Ey, Gxy, νxy et contraintes de première rupture
-                   ΣX+, ΣX-, ΣY+, ΣY-, ΣXY (critère quadratique de Hill).
-
-Trois formules erronées du tableur sont corrigées (voir micromecanique() et
-facteur_hill()). Avec les formules du tableur telles quelles, les résultats
-étaient identiques au fichier Excel.
-
 LANCEMENT
 ---------
     python3 calcul_composite.py          (ouvre l'interface dans le navigateur)
